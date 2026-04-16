@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial App</title>
+</head>
+<body>
+
+    <h2>Factorial Calculator</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        <input type="number" name="number" placeholder="Enter number" required>
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if result is not None %}
+        <h3>Result: {{ result }}</h3>
+    {% endif %}
+
+</body>
+</html>
